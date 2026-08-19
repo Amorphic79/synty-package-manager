@@ -1,0 +1,10 @@
+{
+  "name": "com.mramorphic.synty-package-manager",
+  "version": "1.0.0",
+  "displayName": "Mr.Amorphic's Synty Package Manager",
+  "description": "A Unity Editor tool for tracking, importing, and version-managing locally downloaded Synty asset packages.",
+  "unity": "6000.0",
+  "author": {
+    "name": "Mr.Amorphic"
+  }
+}
